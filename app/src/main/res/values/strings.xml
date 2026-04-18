@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RideCompare</string>
+    <string name="tagline">Sabse Sasta Ride — Ek Jagah</string>
+    <string name="pickup_hint">Pickup location</string>
+    <string name="drop_hint">Drop location</string>
+    <string name="compare_btn">Compare Prices</string>
+    <string name="book_btn">Book</string>
+    <string name="cheapest_label">Cheapest</string>
+    <string name="surge_label">Surge</string>
+    <string name="offers_title">Offers &amp; Deals</string>
+    <string name="copy_btn">Copy</string>
+    <string name="refresh_btn">Refresh</string>
+    <string name="exclusive_label">RideCompare Exclusive</string>
+</resources>

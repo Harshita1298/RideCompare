@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1A1A2E</color>
+    <color name="colorPrimaryDark">#16213E</color>
+    <color name="colorAccent">#FF6F00</color>
+
+    <!-- App brand colours -->
+    <color name="uber_black">#000000</color>
+    <color name="ola_orange">#EF5A29</color>
+    <color name="rapido_yellow">#FFD000</color>
+    <color name="indrive_green">#1AB563</color>
+
+    <!-- UI colours -->
+    <color name="cheapest_green">#2E7D32</color>
+    <color name="cheapest_bg">#E8F5E9</color>
+    <color name="surge_red">#E53935</color>
+    <color name="offer_orange">#E65100</color>
+    <color name="exclusive_bg">#FFF8E1</color>
+    <color name="background_grey">#F5F5F5</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="ic_launcher_background">#1A1A2E</color>
+</resources>

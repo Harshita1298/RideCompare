@@ -1,0 +1,269 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.ridecompare.debug"
+4    android:versionCode="1"
+5    android:versionName="1.0.0-DEBUG" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+13-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+14-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:8:5-81
+14-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:8:22-78
+15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+15-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:9:5-79
+15-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:9:22-76
+16    <uses-permission
+16-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:10:5-108
+17        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+17-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:10:22-78
+18        android:maxSdkVersion="18" />
+18-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:10:79-105
+19
+20    <supports-screens
+20-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:9:5-12:40
+21        android:anyDensity="true"
+21-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:10:9-34
+22        android:largeScreens="true"
+22-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:11:9-36
+23        android:normalScreens="true" />
+23-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:12:9-37
+24
+25    <uses-feature
+25-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:14:5-16:36
+26        android:name="android.hardware.location.network"
+26-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:15:9-57
+27        android:required="false" />
+27-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:16:9-33
+28    <uses-feature
+28-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:17:5-19:36
+29        android:name="android.hardware.location.gps"
+29-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:18:9-53
+30        android:required="false" />
+30-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:19:9-33
+31    <uses-feature
+31-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:20:5-22:36
+32        android:name="android.hardware.telephony"
+32-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:21:9-50
+33        android:required="false" />
+33-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:22:9-33
+34    <uses-feature
+34-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:23:5-25:36
+35        android:name="android.hardware.wifi"
+35-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:24:9-45
+36        android:required="false" />
+36-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\acer\.gradle\caches\transforms-4\9f88fdeebdb66cbaffad27805c53ff9f\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:25:9-33
+37
+38    <permission
+38-->[androidx.core:core:1.9.0] C:\Users\acer\.gradle\caches\transforms-4\566acc714c8179f607f6e5bc825559b8\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+39        android:name="com.ridecompare.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+39-->[androidx.core:core:1.9.0] C:\Users\acer\.gradle\caches\transforms-4\566acc714c8179f607f6e5bc825559b8\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+40        android:protectionLevel="signature" />
+40-->[androidx.core:core:1.9.0] C:\Users\acer\.gradle\caches\transforms-4\566acc714c8179f607f6e5bc825559b8\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+41
+42    <uses-permission android:name="com.ridecompare.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+42-->[androidx.core:core:1.9.0] C:\Users\acer\.gradle\caches\transforms-4\566acc714c8179f607f6e5bc825559b8\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+42-->[androidx.core:core:1.9.0] C:\Users\acer\.gradle\caches\transforms-4\566acc714c8179f607f6e5bc825559b8\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+43
+44    <application
+44-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:12:5-74:19
+45        android:allowBackup="true"
+45-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:13:9-35
+46        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+46-->[androidx.core:core:1.9.0] C:\Users\acer\.gradle\caches\transforms-4\566acc714c8179f607f6e5bc825559b8\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+47        android:debuggable="true"
+48        android:extractNativeLibs="true"
+49        android:icon="@mipmap/ic_launcher"
+49-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:14:9-43
+50        android:label="RideCompare"
+50-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:15:9-36
+51        android:roundIcon="@mipmap/ic_launcher_round"
+51-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:16:9-54
+52        android:supportsRtl="true"
+52-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:17:9-35
+53        android:theme="@style/Theme.RideCompare"
+53-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:18:9-49
+54        android:usesCleartextTraffic="true" >
+54-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:19:9-44
+55
+56        <!-- Splash screen is the launcher activity -->
+57        <activity
+57-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:22:9-30:20
+58            android:name="com.ridecompare.SplashActivity"
+58-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:23:13-43
+59            android:exported="true"
+59-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:24:13-36
+60            android:theme="@style/Theme.RideCompare.NoActionBar" >
+60-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:25:13-65
+61            <intent-filter>
+61-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:26:13-29:29
+62                <action android:name="android.intent.action.MAIN" />
+62-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:27:17-69
+62-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:27:25-66
+63
+64                <category android:name="android.intent.category.LAUNCHER" />
+64-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:28:17-77
+64-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:28:27-74
+65            </intent-filter>
+66        </activity>
+67        <activity
+67-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:32:9-36:58
+68            android:name="com.ridecompare.MainActivity"
+68-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:33:13-41
+69            android:exported="false"
+69-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:34:13-37
+70            android:theme="@style/Theme.RideCompare.NoActionBar"
+70-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:35:13-65
+71            android:windowSoftInputMode="adjustResize" />
+71-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:36:13-55
+72        <activity
+72-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:38:9-41:68
+73            android:name="com.ridecompare.CompareActivity"
+73-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:39:13-44
+74            android:exported="false"
+74-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:40:13-37
+75            android:theme="@style/Theme.RideCompare.NoActionBar" />
+75-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:41:13-65
+76        <activity
+76-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:43:9-46:68
+77            android:name="com.ridecompare.OffersActivity"
+77-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:44:13-43
+78            android:exported="false"
+78-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:45:13-37
+79            android:theme="@style/Theme.RideCompare.NoActionBar" />
+79-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:46:13-65
+80        <activity
+80-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:48:9-51:68
+81            android:name="com.ridecompare.LoginActivity"
+81-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:49:13-42
+82            android:exported="false"
+82-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:50:13-37
+83            android:theme="@style/Theme.RideCompare.NoActionBar" />
+83-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:51:13-65
+84        <activity
+84-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:53:9-56:68
+85            android:name="com.ridecompare.RegisterActivity"
+85-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:54:13-45
+86            android:exported="false"
+86-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:55:13-37
+87            android:theme="@style/Theme.RideCompare.NoActionBar" />
+87-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:56:13-65
+88        <activity
+88-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:58:9-61:68
+89            android:name="com.ridecompare.ForgotPasswordActivity"
+89-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:59:13-51
+90            android:exported="false"
+90-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:60:13-37
+91            android:theme="@style/Theme.RideCompare.NoActionBar" />
+91-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:61:13-65
+92        <activity
+92-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:63:9-66:68
+93            android:name="com.ridecompare.ProfileActivity"
+93-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:64:13-44
+94            android:exported="false"
+94-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:65:13-37
+95            android:theme="@style/Theme.RideCompare.NoActionBar" />
+95-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:66:13-65
+96        <activity
+96-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:68:9-72:68
+97            android:name="com.ridecompare.MapPickerActivity"
+97-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:69:13-46
+98            android:exported="false"
+98-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:70:13-37
+99            android:label="Select Location"
+99-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:71:13-44
+100            android:theme="@style/Theme.RideCompare.NoActionBar" />
+100-->C:\Users\acer\Downloads\files\RideCompare_AndroidProject\RideCompare\app\src\main\AndroidManifest.xml:72:13-65
+101
+102        <provider
+102-->[androidx.emoji2:emoji2:1.2.0] C:\Users\acer\.gradle\caches\transforms-4\1f92642ae243f896e0e65bfb826cd016\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+103            android:name="androidx.startup.InitializationProvider"
+103-->[androidx.emoji2:emoji2:1.2.0] C:\Users\acer\.gradle\caches\transforms-4\1f92642ae243f896e0e65bfb826cd016\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+104            android:authorities="com.ridecompare.debug.androidx-startup"
+104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\acer\.gradle\caches\transforms-4\1f92642ae243f896e0e65bfb826cd016\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+105            android:exported="false" >
+105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\acer\.gradle\caches\transforms-4\1f92642ae243f896e0e65bfb826cd016\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+106            <meta-data
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\acer\.gradle\caches\transforms-4\1f92642ae243f896e0e65bfb826cd016\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+107                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\acer\.gradle\caches\transforms-4\1f92642ae243f896e0e65bfb826cd016\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+108                android:value="androidx.startup" />
+108-->[androidx.emoji2:emoji2:1.2.0] C:\Users\acer\.gradle\caches\transforms-4\1f92642ae243f896e0e65bfb826cd016\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+109            <meta-data
+109-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\acer\.gradle\caches\transforms-4\16319bfea425ccb34cdee45574e85a2f\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+110                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+110-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\acer\.gradle\caches\transforms-4\16319bfea425ccb34cdee45574e85a2f\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+111                android:value="androidx.startup" />
+111-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\acer\.gradle\caches\transforms-4\16319bfea425ccb34cdee45574e85a2f\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+112            <meta-data
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+113                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+114                android:value="androidx.startup" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+115        </provider>
+116
+117        <activity
+117-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\acer\.gradle\caches\transforms-4\c902f199e86585253c2e98e3e2096cb7\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+118            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+118-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\acer\.gradle\caches\transforms-4\c902f199e86585253c2e98e3e2096cb7\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+119            android:exported="false"
+119-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\acer\.gradle\caches\transforms-4\c902f199e86585253c2e98e3e2096cb7\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+120            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+120-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\acer\.gradle\caches\transforms-4\c902f199e86585253c2e98e3e2096cb7\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+121
+122        <meta-data
+122-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\acer\.gradle\caches\transforms-4\85067b8b5413ad85fcf37f3f67624e2c\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+123            android:name="com.google.android.gms.version"
+123-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\acer\.gradle\caches\transforms-4\85067b8b5413ad85fcf37f3f67624e2c\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+124            android:value="@integer/google_play_services_version" />
+124-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\acer\.gradle\caches\transforms-4\85067b8b5413ad85fcf37f3f67624e2c\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+125
+126        <receiver
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+127            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+128            android:directBootAware="false"
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+129            android:enabled="true"
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+130            android:exported="true"
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+131            android:permission="android.permission.DUMP" >
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+132            <intent-filter>
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+133                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+134            </intent-filter>
+135            <intent-filter>
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+136                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+136-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+136-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+137            </intent-filter>
+138            <intent-filter>
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+139                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+139-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+139-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+140            </intent-filter>
+141            <intent-filter>
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+142                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\acer\.gradle\caches\transforms-4\7f959c22d7eb474bdd492053f1b9be09\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+143            </intent-filter>
+144        </receiver>
+145    </application>
+146
+147</manifest>

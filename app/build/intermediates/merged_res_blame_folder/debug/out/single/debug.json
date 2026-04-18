@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.ridecompare.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_login.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_offers.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_offers.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/drawable_ic_indrive.xml.flat",
+        "source": "com.ridecompare.app-main-38:/drawable/ic_indrive.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_item_ride.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/item_ride.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_main.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.ridecompare.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/drawable_ic_ola.xml.flat",
+        "source": "com.ridecompare.app-main-38:/drawable/ic_ola.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_item_offer.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/item_offer.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/drawable_ic_uber.xml.flat",
+        "source": "com.ridecompare.app-main-38:/drawable/ic_uber.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_register.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/color_chip_text_color.xml.flat",
+        "source": "com.ridecompare.app-main-38:/color/chip_text_color.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/drawable_edit_text_bg.xml.flat",
+        "source": "com.ridecompare.app-main-38:/drawable/edit_text_bg.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_map_picker.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_map_picker.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_profile.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_splash.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.ridecompare.app-main-38:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/drawable_ic_rapido.xml.flat",
+        "source": "com.ridecompare.app-main-38:/drawable/ic_rapido.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_forgot_password.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_forgot_password.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/drawable_chip_selector.xml.flat",
+        "source": "com.ridecompare.app-main-38:/drawable/chip_selector.xml"
+    },
+    {
+        "merged": "com.ridecompare.app-merged_res-36:/layout_activity_compare.xml.flat",
+        "source": "com.ridecompare.app-main-38:/layout/activity_compare.xml"
+    }
+]

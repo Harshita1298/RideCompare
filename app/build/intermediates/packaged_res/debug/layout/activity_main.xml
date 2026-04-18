@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ── Header ───────────────────────────────────────────── -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1A1A2E"
+            android:padding="20dp"
+            android:paddingTop="40dp"
+            android:paddingBottom="32dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_alignParentStart="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🚀 RideCompare"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sabse sasta ride dhundho — time waste nahi"
+                    android:textSize="13sp"
+                    android:textColor="#B0BEC5"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnProfile"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_myplaces"
+                app:tint="#FFFFFF"
+                android:contentDescription="Profile" />
+        </RelativeLayout>
+
+        <!-- ── Input Card ─────────────────────────────────────────── -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Where are you going?"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A1A2E"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Pickup row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:layout_width="28dp"
+                        android:layout_height="wrap_content"
+                        android:text="🟢"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/etPickup"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Pickup location"
+                        android:textSize="15sp"
+                        android:background="@android:color/transparent"
+                        android:inputType="textPostalAddress"
+                        android:imeOptions="actionNext"
+                        android:maxLines="2"
+                        android:layout_marginStart="8dp"
+                        android:completionThreshold="1" />
+
+                    <ImageButton
+                        android:id="@+id/btnMapPickup"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:src="@android:drawable/ic_menu_mapmode"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Select on map"
+                        android:layout_marginEnd="4dp"
+                        app:tint="#757575" />
+
+                    <ImageButton
+                        android:id="@+id/btnMyLocation"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:src="@android:drawable/ic_menu_mylocation"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Use my location" />
+                </LinearLayout>
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#E0E0E0"
+                    android:layout_marginStart="36dp"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Drop row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="28dp"
+                        android:layout_height="wrap_content"
+                        android:text="🔴"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/etDrop"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Drop location"
+                        android:textSize="15sp"
+                        android:background="@android:color/transparent"
+                        android:inputType="textPostalAddress"
+                        android:imeOptions="actionDone"
+                        android:maxLines="2"
+                        android:layout_marginStart="8dp"
+                        android:completionThreshold="1" />
+
+                    <ImageButton
+                        android:id="@+id/btnMapDrop"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:src="@android:drawable/ic_menu_mapmode"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Select on map"
+                        app:tint="#757575" />
+                </LinearLayout>
+
+                <!-- Progress bar (hidden by default) -->
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:visibility="gone"
+                    android:layout_marginTop="8dp" />
+
+                <!-- Compare Button -->
+                <Button
+                    android:id="@+id/btnCompare"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Compare Prices 🔍"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#1A1A2E"
+                    android:layout_marginTop="20dp"
+                    app:cornerRadius="12dp" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── Supported Apps Banner ──────────────────────────────── -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="3dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="We compare prices from"
+                    android:textSize="13sp"
+                    android:textColor="#757575"
+                    android:layout_marginBottom="10dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="⚫ Uber"
+                        android:gravity="center" android:textStyle="bold" android:textSize="13sp"
+                        android:textColor="#1A1A2E"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="🟠 Ola"
+                        android:gravity="center" android:textStyle="bold" android:textSize="13sp"
+                        android:textColor="#1A1A2E"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="🟡 Rapido"
+                        android:gravity="center" android:textStyle="bold" android:textSize="13sp"
+                        android:textColor="#1A1A2E"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="🟢 inDrive"
+                        android:gravity="center" android:textStyle="bold" android:textSize="13sp"
+                        android:textColor="#1A1A2E"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── Offers Button ──────────────────────────────────────── -->
+        <Button
+            android:id="@+id/btnOffers"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="🎁 View Exclusive Offers"
+            android:textSize="15sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF6F00"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp"
+            app:cornerRadius="12dp" />
+
+    </LinearLayout>
+</ScrollView>
