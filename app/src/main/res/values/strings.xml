@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">RideCompare</string>
-    <string name="tagline">Sabse Sasta Ride — Ek Jagah</string>
+    <string name="tagline">Compare Prices — Save Money</string>
     <string name="pickup_hint">Pickup location</string>
     <string name="drop_hint">Drop location</string>
     <string name="compare_btn">Compare Prices</string>

@@ -1,6 +1,6 @@
-# 🚀 RideCompare — Sabse Sasta Ride, Ek Jagah 🇮🇳
+# 🚀 RideCompare — Compare Rides Instantly 🇮🇳
 
-**RideCompare** ek smart Android application hai jo users ko **Uber, Ola, Rapido, aur inDrive** ke prices ek hi screen par compare karne mein madad karta hai. Ab aapko har app alag se kholne ki zaroorat nahi — bas destination daalo aur sabse sasti ride chunno!
+**RideCompare** is a smart Android application that allows users to compare ride prices across multiple providers like **Uber, Ola, Rapido, and inDrive** on a single screen. No more switching between apps—save time and money by finding the cheapest ride instantly!
 
 ---
 
@@ -8,24 +8,24 @@
 
 | Feature | Details |
 |---|---|
-| 🔍 **Live Comparison** | Uber, Ola, Rapido, inDrive ke options ek saath dekho |
-| 🗺️ **Free Map Picker** | OpenStreetMap (OSM) integration — select location on map (100% Free) |
-| 🏍️ **Vehicle Filters** | Bike, Auto, Mini, Sedan, aur SUV ke liye alag filters |
-| 🎁 **Exclusive Offers** | RideCompare users ke liye special coupons aur deals |
-| 👤 **User Profile** | Personal details (Name, DOB, Address) ke saath registration |
-| 🔑 **Auth Flow** | Login, Registration, aur Forgot Password features |
-| 📍 **Smart Location** | GPS se current location automatically detect kare |
-| ⚡ **No Google Fees** | OSM use karne ki wajah se koi billing ya API key ka chakkar nahi |
+| 🔍 **Live Comparison** | View options from Uber, Ola, Rapido, and inDrive side-by-side. |
+| 🗺️ **Free Map Picker** | Integrated OpenStreetMap (OSM) for location selection (100% Free). |
+| 🏍️ **Vehicle Filters** | Specific filters for Bike, Auto, Mini, Sedan, and SUV. |
+| 🎁 **Exclusive Offers** | Access special coupons and deals for RideCompare users. |
+| 👤 **User Profile** | Full registration flow with Name, DOB, and Address. |
+| 🔑 **Auth Flow** | Secure Login, Registration, and Forgot Password features. |
+| 📍 **Smart Location** | Automatically detects current location using GPS. |
+| ⚡ **No Google Fees** | Uses OSMDroid to avoid billing and API key requirements. |
 
 ---
 
 ## 📸 App Flow
 
-1. **Splash Screen:** App ka intro.
-2. **Main Screen:** Pickup aur Drop location dalein (ya Map se select karein).
-3. **Compare Screen:** Sabhi available rides ki list prices aur ETA ke saath.
-4. **Offers Screen:** Exclusive deals aur promo codes (Login required).
-5. **Profile Screen:** User settings aur Logout option.
+1. **Splash Screen:** App introduction.
+2. **Main Screen:** Enter Pickup and Drop locations (or select from Map).
+3. **Compare Screen:** View all available rides sorted by price and ETA.
+4. **Offers Screen:** Browse exclusive deals and promo codes (Login required).
+5. **Profile Screen:** Manage personal details and Logout.
 
 ---
 
@@ -36,7 +36,7 @@
 - **Maps:** OpenStreetMap (osmdroid) — *Free alternative to Google Maps*
 - **Location:** Google Play Services Location (FusedLocationProvider)
 - **Networking:** Retrofit & OkHttp (Ready for real API integration)
-- **Storage:** SharedPreferences (for User Session)
+- **Storage:** SharedPreferences (User session management)
 
 ---
 
@@ -47,31 +47,31 @@
    git clone https://github.com/YOUR_USERNAME/RideCompare.git
    ```
 2. **Open in Android Studio:**
-   - `File > Open` par jayein aur project folder select karein.
+   - Go to `File > Open` and select the project folder.
 3. **Sync Gradle:**
-   - Android Studio automatically dependencies download karega.
+   - Android Studio will automatically download all dependencies.
 4. **Run:**
-   - `Run > Run 'app'` par click karein ya apne device ko connect karein.
+   - Click `Run > Run 'app'` or connect your physical device.
 
-*Note: Is project mein OpenStreetMap use kiya gaya hai, isliye aapko Google Maps API key ki zaroorat nahi hai. Sab kuch out-of-the-box chalega!*
+*Note: This project uses OpenStreetMap, so no Google Maps API key is required. Everything works out-of-the-box!*
 
 ---
 
 ## 📂 Project Structure
 
-- `com.ridecompare.MainActivity`: Search aur Location selection.
-- `com.ridecompare.CompareActivity`: Price comparison logic.
-- `com.ridecompare.MapPickerActivity`: OpenStreetMap based pin selection.
-- `com.ridecompare.LoginActivity / RegisterActivity`: User Authentication.
-- `com.ridecompare.utils.PriceCalculator`: Fare calculation logic.
+- `com.ridecompare.MainActivity`: Search and location selection.
+- `com.ridecompare.CompareActivity`: Price comparison logic and sorting.
+- `com.ridecompare.MapPickerActivity`: OpenStreetMap based location picking.
+- `com.ridecompare.LoginActivity / RegisterActivity`: User Authentication flow.
+- `com.ridecompare.utils.PriceCalculator`: Simulated fare calculation engine.
 
 ---
 
 ## 🤝 Contributing
-Agar aap is project mein contribute karna chahte hain (jaise real API integration), toh please **Fork** karein aur **Pull Request** bheinjein.
+Contributions are welcome! If you'd like to integrate real APIs or add new features, please **Fork** the repo and submit a **Pull Request**.
 
 ---
 
 ## 👤 Developed By
-**Your Name / Team RideCompare**  
-*Saving every Indian's time and money, one ride at a time.* 🚀
+**Harshita Gupta**  
+*Helping users save time and money on every ride.* 🚀
